@@ -9,6 +9,11 @@
 
 * **code:** propose project skills for repeated corrections in `/remember` ([#8564](https://github.com/langchain-ai/deepagents/issues/8564)) ([55619a8](https://github.com/langchain-ai/deepagents/commit/55619a8eca55d6928739d08dfc42d927f6c8072b))
 
+### Dependencies
+
+- `deepagents`: `==0.7.54` → `==0.7.55`
+- `langsmith`: `>=0.18.0` → `>=0.18.2`
+
 ## [0.2.29](https://github.com/langchain-ai/deepagents/compare/deepagents-code==0.2.28...deepagents-code==0.2.29) (2026-12-22)
 
 ### Features
