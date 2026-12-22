@@ -2,6 +2,13 @@
 
 # Deep Agents Code Changelog
 
+## [0.2.30](https://github.com/langchain-ai/deepagents/compare/deepagents-code==0.2.29...deepagents-code==0.2.30) (2026-12-22)
+
+
+### Features
+
+* **code:** propose project skills for repeated corrections in `/remember` ([#8564](https://github.com/langchain-ai/deepagents/issues/8564)) ([55619a8](https://github.com/langchain-ai/deepagents/commit/55619a8eca55d6928739d08dfc42d927f6c8072b))
+
 ## [0.2.29](https://github.com/langchain-ai/deepagents/compare/deepagents-code==0.2.28...deepagents-code==0.2.29) (2026-12-22)
 
 ### Features
